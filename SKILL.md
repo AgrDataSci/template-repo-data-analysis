@@ -33,7 +33,7 @@ Skip this for quick exploratory questions, such as checking columns or a single 
 3. Put the user's input in `data/` unchanged. Write cleaned or derived data to `output/` from the scripts, never by hand.
 4. Follow the conventions below for script names, headers and relative paths, so the project runs on any computer.
 5. If the user supplied their own scripts and your scripts differ substantially from them, keep the originals unchanged in `script/user-script/`. Substantial means a different method, model, data filtering or outcome variable, not only renamed objects or updated paths. In the README, list what changed and why, script by script. When the changes are minor, edit the user's scripts in place and note the edits in the README.
-6. Generate every file in `output/` by running the scripts. If you cannot run R, run the analysis in Python or another language you can execute, then translate it to R for `script/`. For ranking models and climate indices in Python, use the maniva ports [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) and [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends), which mirror the R packages so the R translation is line by line. When the analysis follows a use case of [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows), start from its `script/python/`, checked against R. In that case
+6. Generate every file in `output/` by running the scripts. Run R only when `Rscript --version` answers and the packages load, or when the user asks for R, and never install R or spend turns making it work. Otherwise run the analysis in Python, the usual case for AI assistants, and translate it to R for `script/`. For ranking models and climate indices in Python, use the maniva ports, installed at the commits pinned in the `requirements-python.txt` and `requirements-pygosset.txt` of tricot-analysis-workflows, as its "R and Python" section shows. The ports are [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) and [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends), which mirror the R packages so the R translation is line by line. When the analysis follows a use case of [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows), start from its `script/python/`, checked against R. In that case
    - keep the code that produced the outputs in `script/other-language/`, so the outputs remain reproducible
    - mark each R script as untested in its header and in the README
    - name the packages you used in place of the R ones, with their versions, and say where results may differ (each port lists its differences in `docs/compatibility.md`)
@@ -58,7 +58,7 @@ Before packaging, check the input for personal data such as names, phone numbers
 
 ## Conventions
 
-- R is the default language. Use `=` for assignment.
+- R is the language of the project's scripts, and Python is what AI assistants usually run (step 6). Use `=` for assignment in R.
 - Run every script from the project root, with paths relative to it.
 - Number scripts in the order they run (`01-`, `02-`). Give the test and the decision record the same number.
 - Use lowercase file names with `-` or `_`, never spaces.

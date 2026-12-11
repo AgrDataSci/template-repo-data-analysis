@@ -1,6 +1,6 @@
 # FAIR and AI-ready template for data analysis projects
 
-> A project scaffold for R analyses that people and AI assistants can rerun, trace and cite. Each script comes with a decision record, a test and a provenance entry linking its outputs to the data, protocol and evidence behind them. Part of maniva, the AgrDataSci AI-ready documentation suite.
+> A project scaffold for R analyses that people and AI assistants can rerun, trace and cite. Each script comes with a decision record, a test and a provenance entry linking its outputs to the data, protocol and evidence behind them. Part of maniva, an open commons for agricultural research. Agents that cannot run R run the analysis in Python with the maniva ports, then translate it to R.
 
 Write maniva and tricot in lowercase, always, including at the start of a sentence. tricot stands for triadic comparison of technology options.
 
@@ -18,4 +18,11 @@ Read SKILL.md before helping a user. It holds the rules, the conventions and the
 - [decisions/_template.md](https://raw.githubusercontent.com/AgrDataSci/template-repo-data-analysis/main/decisions/_template.md): template for a methodological decision record
 - [decisions/01-example-plackett-luce-concept-testing.md](https://raw.githubusercontent.com/AgrDataSci/template-repo-data-analysis/main/decisions/01-example-plackett-luce-concept-testing.md): a filled example
 - [metadata/README.md](https://raw.githubusercontent.com/AgrDataSci/template-repo-data-analysis/main/metadata/README.md): metadata, citation and Zenodo publication
-- [maniva](https://github.com/AgrDataSci/maniva): index of the linked repositories
+
+## Related layers
+
+- [maniva](https://raw.githubusercontent.com/AgrDataSci/maniva/main/SKILL.md): the entry point to every layer, with a [glossary](https://raw.githubusercontent.com/AgrDataSci/maniva/main/GLOSSARY.md) of the terms used across them
+- [tricot-analysis-workflows](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/SKILL.md): the team's analytical methods, in R with Python translations checked against R, which agents run by default
+- [tricot-data](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/SKILL.md): the open trial data, one file per trial and three Parquet tables for questions across trials
+- [maniva-reports](https://raw.githubusercontent.com/AgrDataSci/maniva-reports/main/SKILL.md): technical and annual reports from trial data
+- Python ports [pyPlackettLuce](https://raw.githubusercontent.com/AgrDataSci/pyPlackettLuce/main/README.md), [pygosset](https://raw.githubusercontent.com/AgrDataSci/pygosset/main/README.md) and [pyclimatrends](https://raw.githubusercontent.com/AgrDataSci/pyclimatrends/main/README.md): PlackettLuce, gosset and climatrends in Python, installed at the commits pinned in [requirements-python.txt](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt) and [requirements-pygosset.txt](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt)

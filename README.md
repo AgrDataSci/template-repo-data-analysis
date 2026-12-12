@@ -15,7 +15,24 @@ A reusable, project-oriented template for data analysis that follows the FAIR pr
 
 The template is the cross-cutting resource of [maniva](https://github.com/AgrDataSci/maniva), the AgrDataSci family of repositories for evidence, protocols, data and analysis. It is not a layer of evidence. It is the scaffold any of those layers, or any research project, can start from.
 
+## Use it
+
+You need no installation and no code.
+
+1. Copy the maniva link.
+   ```text
+   https://github.com/AgrDataSci/maniva
+   ```
+2. Paste it into Claude or ChatGPT, on the website or the phone app. These are the assistants we test maniva with. Gemini and Copilot give weaker answers for now, and others such as DeepSeek are untested. If you try one, [tell us how it went](https://forms.gle/iJqjqCWhWVify6mH6).
+3. Ask your question in your own words, for example "Set up a project folder for my maize trial analysis that others can rerun and cite."
+
+The assistant builds the folder from this template, with your data, scripts, decision records and citation files, and explains each part. New to data management? Read [Start here](#new-to-data-management-start-here). To keep the answer to the template, paste this repository's link instead, `https://github.com/AgrDataSci/template-repo-data-analysis`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as FAIR, template and DOI.
+
+**AI assistants.** Read [`AGENTS.md`](AGENTS.md), then [`SKILL.md`](SKILL.md).
+
 ---
+
+*The rest of this page is for people who work with the files and code directly.*
 
 ## Objectives
 
